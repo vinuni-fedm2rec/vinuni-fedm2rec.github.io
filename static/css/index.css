@@ -235,6 +235,7 @@ a:focus-visible, .button:focus-visible { outline: 2px solid var(--primary-color)
 #publications .publication-entry-venue.is-preprint { border-color: #fde68a; background: #fffbeb; color: #92400e; }
 #publications .button.is-light.is-active { background: #e0e7ff !important; color: var(--primary-hover) !important; }
 .soon-tag { font-size: 0.78rem; color: var(--text-light); font-style: italic; margin-left: 0.25rem; }
+#publications .publication-entry-note { margin: 0.2rem 0 0; color: var(--text-secondary); font-size: 0.875rem; font-style: italic; }
 .toggle-panel { position: relative; margin-top: 0.85rem; }
 .toggle-panel.abstract p {
   margin: 0; padding: 0.9rem 1rem; border-left: 3px solid #bfdbfe; background: var(--background-secondary);

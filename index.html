@@ -134,6 +134,38 @@
     <div class="container is-max-desktop">
       <h2 class="title is-3 has-text-centered">Publications</h2>
 
+      <section class="publication-group" aria-labelledby="publications-2027">
+        <h3 class="publication-group-title" id="publications-2027">2027</h3>
+        <ul class="publication-list">
+
+          <li class="box publication-entry" id="paper-failure-lesson-memory">
+            <p class="publication-entry-venue">ECIR 2027</p>
+            <h4 class="title is-4 publication-entry-title">Can Mistakes Benefit Agentic Recommenders? Failure-Lesson Memory with Collaborative Retrieval</h4>
+            <p class="publication-entry-authors">Hai Dang Kieu, Hoang Nam Nguyen, Dung D. Le, Qiang Wu, Min Xu</p>
+            <p class="publication-entry-note">The 49th European Conference on Information Retrieval (ECIR 2027), Full Paper Track</p>
+            <div class="buttons publication-actions">
+              <span class="soon-tag">Paper link coming soon</span>
+            </div>
+          </li>
+
+          <li class="box publication-entry" id="paper-pcml">
+            <p class="publication-entry-venue">ECIR 2027</p>
+            <h4 class="title is-4 publication-entry-title">Towards Complementary Graph Views for Multimodal Recommendation</h4>
+            <p class="publication-entry-authors">Lam Anh Vu, Hai-Dang Kieu, Min Xu, Dung D. Le</p>
+            <p class="publication-entry-note">The 49th European Conference on Information Retrieval (ECIR 2027), Full Paper Track</p>
+            <div class="buttons publication-actions">
+              <!-- PDF, code and BibTeX: "<Update soon>" in the sheet -->
+              <button type="button" class="button is-light toggle" data-target="abs-pcml" aria-expanded="false"><span class="icon"><i class="fas fa-align-left" aria-hidden="true"></i></span><span>Abstract</span></button>
+              <span class="soon-tag">Paper link coming soon</span>
+            </div>
+            <div class="toggle-panel abstract" id="abs-pcml" hidden>
+              <p>Graph-based multimodal recommenders increasingly exploit additional graph structures or modified propagation patterns to capture diverse preference signals. The key question, however, is whether such differences actually contribute predictive information beyond the original view, rather than reproduce what is already captured or disrupt useful collaborative evidence. We address this gap by formulating predictive complementarity, where complementarity is determined by how much a candidate view improves the recommendation objective relative to a reference view. Our analysis suggests that adaptive propagation may help a candidate view capture complementary information for preference relations that remain insufficiently captured by the reference. Based on this insight, we propose Predictive Complementarity Mask Learning (PCML), which preserves the reference propagation while learning a soft-masked candidate view and adaptively fusing it with the reference view for recommendation. Experiments on three real-world datasets show superior performance over strong state-of-the-art baselines and consistent gains across backbones, feature representations, and modality combinations. Further analyses show gains beyond capacity scaling or branch duplication, together with evidence of predictive complementarity, different behaviors across popular and niche items, and a distinct spectral profile in the learned view.</p>
+            </div>
+          </li>
+
+        </ul>
+      </section>
+
       <section class="publication-group" aria-labelledby="publications-2026">
         <h3 class="publication-group-title" id="publications-2026">2026</h3>
         <ul class="publication-list">
@@ -219,20 +251,6 @@
       primaryClass={cs.AI},
       url={https://arxiv.org/abs/2609.17890},
 }</code></pre>
-            </div>
-          </li>
-
-          <li class="box publication-entry" id="paper-pcml">
-            <p class="publication-entry-venue is-review">Under review (ECIR)</p>
-            <h4 class="title is-4 publication-entry-title">Towards Complementary Graph Views for Multimodal Recommendation</h4>
-            <p class="publication-entry-authors">Lam Anh Vu, Hai-Dang Kieu, Min Xu, Dung D. Le</p>
-            <div class="buttons publication-actions">
-              <!-- PDF, code and BibTeX: "<Update soon>" in the sheet -->
-              <button type="button" class="button is-light toggle" data-target="abs-pcml" aria-expanded="false"><span class="icon"><i class="fas fa-align-left" aria-hidden="true"></i></span><span>Abstract</span></button>
-              <span class="soon-tag">Paper &amp; code coming soon</span>
-            </div>
-            <div class="toggle-panel abstract" id="abs-pcml" hidden>
-              <p>Graph-based multimodal recommenders increasingly exploit additional graph structures or modified propagation patterns to capture diverse preference signals. The key question, however, is whether such differences actually contribute predictive information beyond the original view, rather than reproduce what is already captured or disrupt useful collaborative evidence. We address this gap by formulating predictive complementarity, where complementarity is determined by how much a candidate view improves the recommendation objective relative to a reference view. Our analysis suggests that adaptive propagation may help a candidate view capture complementary information for preference relations that remain insufficiently captured by the reference. Based on this insight, we propose Predictive Complementarity Mask Learning (PCML), which preserves the reference propagation while learning a soft-masked candidate view and adaptively fusing it with the reference view for recommendation. Experiments on three real-world datasets show superior performance over strong state-of-the-art baselines and consistent gains across backbones, feature representations, and modality combinations. Further analyses show gains beyond capacity scaling or branch duplication, together with evidence of predictive complementarity, different behaviors across popular and niche items, and a distinct spectral profile in the learned view.</p>
             </div>
           </li>
 
